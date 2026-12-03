@@ -1,0 +1,16 @@
+# Generated build files
+build/
+build-*/
+Debug/
+Release/
+*.o
+*.obj
+*.elf
+*.map
+
+# Qt local configuration
+*.pro.user
+*.pro.user.*
+
+# Python cache
+__pycache__/
